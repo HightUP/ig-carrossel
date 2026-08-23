@@ -1,0 +1,14 @@
+{
+  "name": "ig-carrossel",
+  "version": "1.0.0",
+  "description": "Template + export headless do carrossel Instagram @thalison.ia (marca High Up)",
+  "type": "module",
+  "scripts": {
+    "export": "node export.mjs template.html output"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "playwright": "^1.62.1"
+  }
+}
